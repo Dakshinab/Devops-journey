@@ -15,3 +15,4 @@
 - A branch is only a pointer to a commit. Nothing is copied.
 - A conflict happens when both sides change the same line.
 - A branch stays on my computer until I push it.
+- SSH keys let me push without a password or token.
