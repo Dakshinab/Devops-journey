@@ -15,7 +15,7 @@ This repo is where I rebuild and practice the full DevOps path, step by step.
 | 01 | Linux and WSL2 | Linux, WSL2, permissions, users | Done |
 | 02 | Git and GitHub | Git, GitHub | Done |
 | 03 | Networking | DNS, HTTP, ports, firewall, curl | Done |
-| 04 | Bash scripting | Bash | Not started |
+| 04 | Bash scripting | Bash | Done |
 | 05 | Docker | Docker, Docker Compose | Not started |
 | 06 | AWS | IAM, EC2, S3, VPC, CloudWatch | Not started |
 | 07 | CI/CD | GitHub Actions, Jenkins | Not started |
